@@ -1,4 +1,4 @@
 # Typing-Master
 This my first html program in gethub
-auther Aman Sincere
+<br>Auther Aman Sincere
 
